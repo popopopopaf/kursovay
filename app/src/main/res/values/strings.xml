@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name" translatable="false">Plant Watering System</string>
+    <string name="title_system" translatable="false">Система автополива</string>
+    <string name="moisture_label" translatable="false">Влажность почвы:</string>
+    <string name="water_label" translatable="false">Вода в резервуаре:</string>
+    <string name="pump_label" translatable="false">Насос:</string>
+    <string name="pump_on" translatable="false">Вкл</string>
+    <string name="pump_off" translatable="false">Выкл</string>
+    <string name="water_available" translatable="false">Есть</string>
+    <string name="water_not_available" translatable="false">Нет</string>
+    <string name="btn_pump_on" translatable="false">Включить насос</string>
+    <string name="btn_pump_off" translatable="false">Выключить насос</string>
+    <string name="btn_connect" translatable="false">Подключить Bluetooth</string>
+    <string name="btn_disconnect" translatable="false">Отключить</string>
+    <string name="status_connected" translatable="false">Подключено</string>
+    <string name="status_disconnected" translatable="false">Не подключено</string>
+    <string name="moisture_format" translatable="false">%d%%</string>
+    <string name="no_data" translatable="false">Нет данных</string>
+    <string name="bluetooth_not_supported" translatable="false">Bluetooth не поддерживается!</string>
+    <string name="connect_first" translatable="false">Сначала подключитесь!</string>
+    <string name="connect_success" translatable="false">Подключено успешно!</string>
+    <string name="connect_error" translatable="false">Ошибка подключения!</string>
+    <string name="connection_lost" translatable="false">Соединение разорвано!</string>
+    <string name="send_error" translatable="false">Ошибка отправки!</string>
+</resources>
